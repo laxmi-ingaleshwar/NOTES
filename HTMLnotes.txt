@@ -241,3 +241,20 @@ It is secure way to send sensitive data.
 Radio button => allows the user to select only one option from a group of choices.
 Check boxes => to select one/more options from a list.
 
+
+HTML Table
+HTML Table represents the data in the form of tables.
+Table is the combination of rows & columns.
+Table is webpage we have to use <table> tag.
+each row of table is represented using <tr> tag.
+each column is representing <td> tag.
+Table contains heading which can be represented using<th> tag.
+Title can be provided by using <caption> tag.
+
+The smallest unit of table is called cell./
+The intersection of row & column is cell.
+
+<thead> => used to provide table heading.
+<tbody> => used to define blocks for table body.
+<tfoot> => used to define block for footer for table.
+<caption> => used to provide title/description for table.
