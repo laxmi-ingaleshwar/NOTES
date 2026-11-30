@@ -218,7 +218,20 @@ LENGTH
 String.length 
 
 STRING STATIC METHODS.
+
 1.String.fromCharCode()
+Create Strings from a sequence of UTF-16 code units (numbers between 0 & 65535).
+limitation => It cannot handle higher range unicode.
+
 2.String.fromCodePoint()
+This method fixes the limitation of fromCharCode().
+It can handle all unicode points (upto 1,114,111) 
+Making it ideal for emojis & rare symbols.
+
 3.String.raw()
+It reads string exactly as they are typed.
+It is useful when writing windows file paths. (C:\USER\Name)
+It is a tag function used with template literal `hello@123*<3/t/herreeew.....`
+
+
 
