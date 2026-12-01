@@ -235,3 +235,28 @@ It is a tag function used with template literal `hello@123*<3/t/herreeew.....`
 
 
 
+STRING INSTANCE METHODS.
+1. at()
+2. charAt()
+3. charCodeAt()
+4. concat()
+5. includes()
+6. indexof()
+7. lastindexof()
+8. slice()
+9. split()
+10. subString()
+11. toupperCase()
+12. tolowerCase()
+13. tolocaleupperCase()
+14. tolocalelowerCase()
+15. trim()
+16. trimStart()
+17. trimEnd()
+18. startsWith()
+19. endwith()
+20. padStart()
+21. padEnd()
+22. replace()
+23. replaceAll()
+24. tostring()
