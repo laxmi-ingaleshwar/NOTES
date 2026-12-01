@@ -258,3 +258,11 @@ The intersection of row & column is cell.
 <tbody> => used to define blocks for table body.
 <tfoot> => used to define block for footer for table.
 <caption> => used to provide title/description for table.
+<th> => provide heading for the table.
+<tr> => provide row to the table.
+<td> => provide column/cell to the table.
+
+cellpadding=> used to increase the surrounding area of a content which is present inside cell.
+col span=> used to merge two/more column.
+Row span=> used to merge two/more rows.
+
