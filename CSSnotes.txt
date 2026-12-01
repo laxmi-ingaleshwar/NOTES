@@ -1,0 +1,15 @@
+INTRODUCTION TO CSS
+CSS (Cascending Style Sheet)
+CSS is a language used to style & design the look of a webpage.
+
+It controls things like colors,fonts,layout & spacing making a webpage look good.
+
+HAYKON WIUM LIE proposed the idea of CSS in 1994.
+The first version of CSS was invented in 1996.
+CSS 2 was released & working on CSS 3 began in 1998.
+CSS 3 was released in the year 2011.
+
+WAYS TO APPLY CSS
+1.INLINE CSS
+2.INTERNAL CSS
+3.EXTERNAL CSS
